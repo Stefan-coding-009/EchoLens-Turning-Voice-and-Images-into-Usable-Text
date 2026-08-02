@@ -1,0 +1,14 @@
+PyQt6>=6.6.0
+faster-whisper>=1.0.0
+easyocr>=1.7.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+sounddevice>=0.4.6
+scipy>=1.11.0
+duckduckgo-search>=6.0.0
+jieba>=0.42.1
+requests>=2.31.0
+Flask>=3.0.0
+opencc-python-reimplemented>=0.1.7
+deep-translator>=1.11.0

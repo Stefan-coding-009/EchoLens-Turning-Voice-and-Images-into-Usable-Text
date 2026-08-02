@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+data/uploads/*
+!data/uploads/.gitkeep
+data/**/*.webm
+data/test_clear_text.png
+*.log
+
+.env
+.env.*
+credentials.json
+
+.DS_Store
+Thumbs.db
+*.swp
+
+# Optional large model caches (re-download on install)
+.cache/
